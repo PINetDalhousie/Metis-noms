@@ -2,10 +2,10 @@
 inputs/pcaps/
 
 # Generated intermediate data
-data/
+#data/
 
 # Generated results
-results/
+#results/
 
 # Python
 __pycache__/
