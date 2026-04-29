@@ -1,6 +1,6 @@
 # Metis
 
-A framework for systematic analysis of IoT traffic that separates periodic heartbeat traffic from user-triggered events using unsupervised clustering, SHAP-based explainability, and bottom-up device-type aggregation.
+An Explainability-Based Study of Coarse- and Fine-Grained Classification of IoT Traffic
 ---
 
 ## Pipeline
