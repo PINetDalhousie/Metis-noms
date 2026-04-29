@@ -7,6 +7,7 @@ A framework for systematic analysis of IoT traffic that separates periodic heart
 The pipeline is split into five consolidated stages, each implemented as a single CLI script. Every stage script accepts `--device` *or* `--device-type` (whichever applies to that stage) and runs on all configured devices/types when neither is supplied.
 
 | Stage | Script | Granularity | Purpose |
+|---|---|---|---|
 | 1 | `s1_preprocessing/metis_preprocess.py` | dataset | DNS/TLS hostname extraction → PCAP decoding (idle + activity) → per-flowburst feature extraction → z-score standardization into the per-device layout |
 | 2 | `s2_shap_clustering/run_shap_clustering.py` | per-device | First-pass DBSCAN on idle traffic + SHAP profiling over CV folds |
 | 3 | `s3_aggregation/run_feature_aggregation.py` | per-device-type | Union of features with `Relative_Importance > 0.20` across devices in a type |
