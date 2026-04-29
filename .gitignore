@@ -1,0 +1,17 @@
+# Raw data (too large / IRB restricted)
+inputs/pcaps/
+
+# Generated intermediate data
+data/
+
+# Generated results
+results/
+
+# Python
+__pycache__/
+*.pyc
+*.pkl
+
+# OS
+.DS_Store
+Thumbs.db

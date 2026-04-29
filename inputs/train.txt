@@ -1,0 +1,2 @@
+REM List activity training PCAP paths here, one per line
+REM Format: inputs/pcaps/{device}/{activity}/{filename}.pcap

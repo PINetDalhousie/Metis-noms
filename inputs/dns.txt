@@ -1,0 +1,2 @@
+REM List DNS/TLS PCAPs here (can combine idle + activity)
+REM Format: inputs/pcaps/{device}/{subdir}/{filename}.pcap
